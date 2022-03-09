@@ -7,6 +7,6 @@ This is a Project to help a non-profit lunch its pilot program for a digital com
 | Names | Profile Pictures   |
 |---|---|
 |  Samir Khoury | ![Profile-Samir](https://user-images.githubusercontent.com/96683609/157392467-25ed72de-2f1b-46d5-9a47-bc76fa5df8d0.png)|
-|  Helena Khalilieh |  ![Profile-Helena](https://user-images.githubusercontent.com/96683609/157392782-fb1ada96-fb63-4868-ad4b-b822fd774fb2.jpeg) |
+|  Helena Khalilieh | ![Profile-Helena](https://user-images.githubusercontent.com/96683609/157393431-adbf5994-f8a7-427f-8167-4bd5c988cf6d.jpeg)|
 |  Jennifer Shammas | ![Profile-Jennifer](https://user-images.githubusercontent.com/96683609/157392931-22c33849-1e1b-494e-865a-facf1168ccd2.jpeg)  |
 |  Tamer Dabit |   |
