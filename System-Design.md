@@ -14,3 +14,5 @@
 # UML Diagram
 ![UML](https://user-images.githubusercontent.com/96683609/157502141-cf5d1afd-1d83-4dbc-aabe-6fbf9d2a08dc.png)
 
+
+# Use case templates
