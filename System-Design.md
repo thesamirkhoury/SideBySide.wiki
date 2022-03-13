@@ -11,7 +11,7 @@ The System is a webapp that should implement the following requirments:
 ## Non Functional Requirements
 - The website must use the Brand Colors.
 - The website must use the Brand Specific font.
-- The website must use the sub brand “Mizam HaHammah”’s logo.
+- The website must use the sub-brand “Mizam HaHammah”’s logo.
 
 # UML Diagram
 ![UML](https://user-images.githubusercontent.com/96683609/157502141-cf5d1afd-1d83-4dbc-aabe-6fbf9d2a08dc.png)
@@ -19,7 +19,7 @@ The System is a webapp that should implement the following requirments:
 
 # Use case templates
 
-## User Use cases:
+## - User Use cases:
 
 ### Open a ticket. 
 
@@ -105,5 +105,5 @@ S8. The System sends a confirmation email to the user with the date and time.
   @S7: database error, ticket not stored in the database, display message.
   @S8: The user’s email is not available on record, Ask for input from the user.
 * **Post Conditions:**
-A new form will be filled, and will be recorded in the database.
+A new form will be filled out, and will be recorded in the database.
   <hr/>
