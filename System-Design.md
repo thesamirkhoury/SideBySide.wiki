@@ -114,6 +114,7 @@ A new form will be filled out, and will be recorded in the database.
 # System Architecture
 
 ## Architecture Diagram
+<img width="1061" alt="Architecture Diagram" src="https://user-images.githubusercontent.com/96683609/158548209-6143da27-c615-45b2-ab26-e2aaa3d575d8.png">
 
 ## System Details
 
