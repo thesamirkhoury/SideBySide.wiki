@@ -1,5 +1,5 @@
 
-## 1. Registered User Use cases
+# 1. Registered User Use cases
 
 ## Open a ticket
 
@@ -87,4 +87,5 @@ S8. The System sends a confirmation email to the user with the date and time.
 A new form will be filled out, and will be recorded in the database.
   
 <hr/>
-## 2. Admin Use cases
+# 2. Admin Use cases
+- **Brief Description:**
