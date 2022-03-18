@@ -1,8 +1,7 @@
-# Use case templates
 
-## - User Use cases
+## 1. Registered User Use cases
 
-### Open a ticket
+## Open a ticket
 
 - **Brief Description:**
 A user opens a ticket to the admins.
