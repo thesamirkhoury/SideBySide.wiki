@@ -38,5 +38,6 @@
     - View blog posts (NO LOGIN REQUIRED)
 
 # Database Architecture
-<img width="1221" alt="DataBase Design" src="https://user-images.githubusercontent.com/96683609/159166168-f2cc6039-8c8d-412c-8088-f4a31d5c1d06.png">
+
+<img width="905" alt="DataBase Design" src="https://user-images.githubusercontent.com/96683609/159220944-10f965eb-719a-41d3-bc9c-617a7e7dcae5.png">
 
